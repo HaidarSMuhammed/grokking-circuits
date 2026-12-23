@@ -1,0 +1,48 @@
+{
+  "key_frequencies": [
+    19,
+    32,
+    34,
+    41
+  ],
+  "embedding_power_in_key_frequencies": 0.9008909091353416,
+  "logit_power": {
+    "bias": 0.24098366498947144,
+    "key_harmonics": 0.7279067076742649,
+    "other_harmonics": 0.0018437100044081944,
+    "remainder": 0.02926582843065262
+  },
+  "test_acc": {
+    "full": 0.9980379343032837,
+    "bias + key": 1.0,
+    "key only": 0.49264225363731384,
+    "bias only": 0.009973838925361633,
+    "key removed": 0.0037606279365718365,
+    "bias removed": 0.5050686597824097,
+    "remainder removed": 1.0,
+    "bias + random other": 0.009973838925361633
+  },
+  "cosine_formula_r2_without_bias": 0.8151090741157532,
+  "cosine_formula_plus_bias_test_acc": 0.8346958756446838,
+  "frequencies_by_logit_power": [
+    32,
+    19,
+    41,
+    34,
+    29,
+    38,
+    15,
+    33
+  ],
+  "test_acc_bias_plus_top_n": [
+    0.009973838925361633,
+    0.05085022747516632,
+    0.433453232049942,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ]
+}
